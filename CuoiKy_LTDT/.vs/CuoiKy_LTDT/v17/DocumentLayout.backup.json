@@ -1,0 +1,277 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Tai\\Desktop\\CuoiKy_LTDT\\CuoiKy_LTDT\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{40F40595-960D-4DB2-9252-9B47E608C367}|CuoiKy_LTDT\\CuoiKy_LTDT.csproj|C:\\Users\\Tai\\Desktop\\CuoiKy_LTDT\\CuoiKy_LTDT\\cuoiky_ltdt\\frunning.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40F40595-960D-4DB2-9252-9B47E608C367}|CuoiKy_LTDT\\CuoiKy_LTDT.csproj|solutionrelative:cuoiky_ltdt\\frunning.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40F40595-960D-4DB2-9252-9B47E608C367}|CuoiKy_LTDT\\CuoiKy_LTDT.csproj|C:\\Users\\Tai\\Desktop\\CuoiKy_LTDT\\CuoiKy_LTDT\\cuoiky_ltdt\\frunning.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{40F40595-960D-4DB2-9252-9B47E608C367}|CuoiKy_LTDT\\CuoiKy_LTDT.csproj|solutionrelative:cuoiky_ltdt\\frunning.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40F40595-960D-4DB2-9252-9B47E608C367}|CuoiKy_LTDT\\CuoiKy_LTDT.csproj|c:\\users\\tai\\desktop\\cuoiky_ltdt\\cuoiky_ltdt\\cuoiky_ltdt\\ctspservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40F40595-960D-4DB2-9252-9B47E608C367}|CuoiKy_LTDT\\CuoiKy_LTDT.csproj|solutionrelative:cuoiky_ltdt\\ctspservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40F40595-960D-4DB2-9252-9B47E608C367}|CuoiKy_LTDT\\CuoiKy_LTDT.csproj|C:\\Users\\Tai\\Desktop\\CuoiKy_LTDT\\CuoiKy_LTDT\\cuoiky_ltdt\\cdiadiemservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40F40595-960D-4DB2-9252-9B47E608C367}|CuoiKy_LTDT\\CuoiKy_LTDT.csproj|solutionrelative:cuoiky_ltdt\\cdiadiemservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40F40595-960D-4DB2-9252-9B47E608C367}|CuoiKy_LTDT\\CuoiKy_LTDT.csproj|C:\\Users\\Tai\\Desktop\\CuoiKy_LTDT\\CuoiKy_LTDT\\cuoiky_ltdt\\flythuyet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40F40595-960D-4DB2-9252-9B47E608C367}|CuoiKy_LTDT\\CuoiKy_LTDT.csproj|solutionrelative:cuoiky_ltdt\\flythuyet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40F40595-960D-4DB2-9252-9B47E608C367}|CuoiKy_LTDT\\CuoiKy_LTDT.csproj|C:\\Users\\Tai\\Desktop\\CuoiKy_LTDT\\CuoiKy_LTDT\\cuoiky_ltdt\\fhuongdan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40F40595-960D-4DB2-9252-9B47E608C367}|CuoiKy_LTDT\\CuoiKy_LTDT.csproj|solutionrelative:cuoiky_ltdt\\fhuongdan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40F40595-960D-4DB2-9252-9B47E608C367}|CuoiKy_LTDT\\CuoiKy_LTDT.csproj|C:\\Users\\Tai\\Desktop\\CuoiKy_LTDT\\CuoiKy_LTDT\\cuoiky_ltdt\\fgioithieu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40F40595-960D-4DB2-9252-9B47E608C367}|CuoiKy_LTDT\\CuoiKy_LTDT.csproj|solutionrelative:cuoiky_ltdt\\fgioithieu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40F40595-960D-4DB2-9252-9B47E608C367}|CuoiKy_LTDT\\CuoiKy_LTDT.csproj|C:\\Users\\Tai\\Desktop\\CuoiKy_LTDT\\CuoiKy_LTDT\\cuoiky_ltdt\\fui1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40F40595-960D-4DB2-9252-9B47E608C367}|CuoiKy_LTDT\\CuoiKy_LTDT.csproj|solutionrelative:cuoiky_ltdt\\fui1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40F40595-960D-4DB2-9252-9B47E608C367}|CuoiKy_LTDT\\CuoiKy_LTDT.csproj|C:\\Users\\Tai\\Desktop\\CuoiKy_LTDT\\CuoiKy_LTDT\\cuoiky_ltdt\\fmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40F40595-960D-4DB2-9252-9B47E608C367}|CuoiKy_LTDT\\CuoiKy_LTDT.csproj|solutionrelative:cuoiky_ltdt\\fmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40F40595-960D-4DB2-9252-9B47E608C367}|CuoiKy_LTDT\\CuoiKy_LTDT.csproj|C:\\Users\\Tai\\Desktop\\CuoiKy_LTDT\\CuoiKy_LTDT\\cuoiky_ltdt\\cdistanceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40F40595-960D-4DB2-9252-9B47E608C367}|CuoiKy_LTDT\\CuoiKy_LTDT.csproj|solutionrelative:cuoiky_ltdt\\cdistanceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40F40595-960D-4DB2-9252-9B47E608C367}|CuoiKy_LTDT\\CuoiKy_LTDT.csproj|C:\\Users\\Tai\\Desktop\\CuoiKy_LTDT\\CuoiKy_LTDT\\cuoiky_ltdt\\fmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{40F40595-960D-4DB2-9252-9B47E608C367}|CuoiKy_LTDT\\CuoiKy_LTDT.csproj|solutionrelative:cuoiky_ltdt\\fmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40F40595-960D-4DB2-9252-9B47E608C367}|CuoiKy_LTDT\\CuoiKy_LTDT.csproj|C:\\Users\\Tai\\Desktop\\CuoiKy_LTDT\\CuoiKy_LTDT\\cuoiky_ltdt\\flythuyet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{40F40595-960D-4DB2-9252-9B47E608C367}|CuoiKy_LTDT\\CuoiKy_LTDT.csproj|solutionrelative:cuoiky_ltdt\\flythuyet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40F40595-960D-4DB2-9252-9B47E608C367}|CuoiKy_LTDT\\CuoiKy_LTDT.csproj|C:\\Users\\Tai\\Desktop\\CuoiKy_LTDT\\CuoiKy_LTDT\\cuoiky_ltdt\\fhuongdan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{40F40595-960D-4DB2-9252-9B47E608C367}|CuoiKy_LTDT\\CuoiKy_LTDT.csproj|solutionrelative:cuoiky_ltdt\\fhuongdan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40F40595-960D-4DB2-9252-9B47E608C367}|CuoiKy_LTDT\\CuoiKy_LTDT.csproj|C:\\Users\\Tai\\Desktop\\CuoiKy_LTDT\\CuoiKy_LTDT\\cuoiky_ltdt\\fgioithieu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{40F40595-960D-4DB2-9252-9B47E608C367}|CuoiKy_LTDT\\CuoiKy_LTDT.csproj|solutionrelative:cuoiky_ltdt\\fgioithieu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40F40595-960D-4DB2-9252-9B47E608C367}|CuoiKy_LTDT\\CuoiKy_LTDT.csproj|C:\\Users\\Tai\\Desktop\\CuoiKy_LTDT\\CuoiKy_LTDT\\cuoiky_ltdt\\fui1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{40F40595-960D-4DB2-9252-9B47E608C367}|CuoiKy_LTDT\\CuoiKy_LTDT.csproj|solutionrelative:cuoiky_ltdt\\fui1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40F40595-960D-4DB2-9252-9B47E608C367}|CuoiKy_LTDT\\CuoiKy_LTDT.csproj|C:\\Users\\Tai\\Desktop\\CuoiKy_LTDT\\CuoiKy_LTDT\\cuoiky_ltdt\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40F40595-960D-4DB2-9252-9B47E608C367}|CuoiKy_LTDT\\CuoiKy_LTDT.csproj|solutionrelative:cuoiky_ltdt\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "fHuongDan.cs",
+              "DocumentMoniker": "C:\\Users\\Tai\\Desktop\\CuoiKy_LTDT\\CuoiKy_LTDT\\CuoiKy_LTDT\\fHuongDan.cs",
+              "RelativeDocumentMoniker": "CuoiKy_LTDT\\fHuongDan.cs",
+              "ToolTip": "C:\\Users\\Tai\\Desktop\\CuoiKy_LTDT\\CuoiKy_LTDT\\CuoiKy_LTDT\\fHuongDan.cs",
+              "RelativeToolTip": "CuoiKy_LTDT\\fHuongDan.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T14:55:31.971Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "fGioiThieu.cs",
+              "DocumentMoniker": "C:\\Users\\Tai\\Desktop\\CuoiKy_LTDT\\CuoiKy_LTDT\\CuoiKy_LTDT\\fGioiThieu.cs",
+              "RelativeDocumentMoniker": "CuoiKy_LTDT\\fGioiThieu.cs",
+              "ToolTip": "C:\\Users\\Tai\\Desktop\\CuoiKy_LTDT\\CuoiKy_LTDT\\CuoiKy_LTDT\\fGioiThieu.cs",
+              "RelativeToolTip": "CuoiKy_LTDT\\fGioiThieu.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T14:55:09.184Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frunning.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Tai\\Desktop\\CuoiKy_LTDT\\CuoiKy_LTDT\\CuoiKy_LTDT\\frunning.cs",
+              "RelativeDocumentMoniker": "CuoiKy_LTDT\\frunning.cs",
+              "ToolTip": "C:\\Users\\Tai\\Desktop\\CuoiKy_LTDT\\CuoiKy_LTDT\\CuoiKy_LTDT\\frunning.cs [Design]*",
+              "RelativeToolTip": "CuoiKy_LTDT\\frunning.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T23:43:11.151Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "fLyThuyet.cs",
+              "DocumentMoniker": "C:\\Users\\Tai\\Desktop\\CuoiKy_LTDT\\CuoiKy_LTDT\\CuoiKy_LTDT\\fLyThuyet.cs",
+              "RelativeDocumentMoniker": "CuoiKy_LTDT\\fLyThuyet.cs",
+              "ToolTip": "C:\\Users\\Tai\\Desktop\\CuoiKy_LTDT\\CuoiKy_LTDT\\CuoiKy_LTDT\\fLyThuyet.cs",
+              "RelativeToolTip": "CuoiKy_LTDT\\fLyThuyet.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T14:55:19.406Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "cTSPService.cs",
+              "DocumentMoniker": "C:\\Users\\Tai\\Desktop\\CuoiKy_LTDT\\CuoiKy_LTDT\\CuoiKy_LTDT\\cTSPService.cs",
+              "RelativeDocumentMoniker": "CuoiKy_LTDT\\cTSPService.cs",
+              "ToolTip": "C:\\Users\\Tai\\Desktop\\CuoiKy_LTDT\\CuoiKy_LTDT\\CuoiKy_LTDT\\cTSPService.cs",
+              "RelativeToolTip": "CuoiKy_LTDT\\cTSPService.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAYwDcAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T14:17:34.861Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frunning.cs",
+              "DocumentMoniker": "C:\\Users\\Tai\\Desktop\\CuoiKy_LTDT\\CuoiKy_LTDT\\CuoiKy_LTDT\\frunning.cs",
+              "RelativeDocumentMoniker": "CuoiKy_LTDT\\frunning.cs",
+              "ToolTip": "C:\\Users\\Tai\\Desktop\\CuoiKy_LTDT\\CuoiKy_LTDT\\CuoiKy_LTDT\\frunning.cs*",
+              "RelativeToolTip": "CuoiKy_LTDT\\frunning.cs*",
+              "ViewState": "AgIAABoAAAAAAAAAAAAAABAAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T14:34:39.877Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "cDiaDiemService.cs",
+              "DocumentMoniker": "C:\\Users\\Tai\\Desktop\\CuoiKy_LTDT\\CuoiKy_LTDT\\CuoiKy_LTDT\\cDiaDiemService.cs",
+              "RelativeDocumentMoniker": "CuoiKy_LTDT\\cDiaDiemService.cs",
+              "ToolTip": "C:\\Users\\Tai\\Desktop\\CuoiKy_LTDT\\CuoiKy_LTDT\\CuoiKy_LTDT\\cDiaDiemService.cs",
+              "RelativeToolTip": "CuoiKy_LTDT\\cDiaDiemService.cs",
+              "ViewState": "AgIAAIQAAAAAAAAAAAAYwHwAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T14:32:56.579Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "fUI1.cs",
+              "DocumentMoniker": "C:\\Users\\Tai\\Desktop\\CuoiKy_LTDT\\CuoiKy_LTDT\\CuoiKy_LTDT\\fUI1.cs",
+              "RelativeDocumentMoniker": "CuoiKy_LTDT\\fUI1.cs",
+              "ToolTip": "C:\\Users\\Tai\\Desktop\\CuoiKy_LTDT\\CuoiKy_LTDT\\CuoiKy_LTDT\\fUI1.cs",
+              "RelativeToolTip": "CuoiKy_LTDT\\fUI1.cs",
+              "ViewState": "AgIAAI0BAAAAAAAAAAAqwJcBAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T14:35:05.16Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "fMenu.cs",
+              "DocumentMoniker": "C:\\Users\\Tai\\Desktop\\CuoiKy_LTDT\\CuoiKy_LTDT\\CuoiKy_LTDT\\fMenu.cs",
+              "RelativeDocumentMoniker": "CuoiKy_LTDT\\fMenu.cs",
+              "ToolTip": "C:\\Users\\Tai\\Desktop\\CuoiKy_LTDT\\CuoiKy_LTDT\\CuoiKy_LTDT\\fMenu.cs",
+              "RelativeToolTip": "CuoiKy_LTDT\\fMenu.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwC8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T14:42:28.857Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "cDistanceService.cs",
+              "DocumentMoniker": "C:\\Users\\Tai\\Desktop\\CuoiKy_LTDT\\CuoiKy_LTDT\\CuoiKy_LTDT\\cDistanceService.cs",
+              "RelativeDocumentMoniker": "CuoiKy_LTDT\\cDistanceService.cs",
+              "ToolTip": "C:\\Users\\Tai\\Desktop\\CuoiKy_LTDT\\CuoiKy_LTDT\\CuoiKy_LTDT\\cDistanceService.cs",
+              "RelativeToolTip": "CuoiKy_LTDT\\cDistanceService.cs",
+              "ViewState": "AgIAAHcAAAAAAAAAAAAgwIIAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T13:21:51.975Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "fLyThuyet.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Tai\\Desktop\\CuoiKy_LTDT\\CuoiKy_LTDT\\CuoiKy_LTDT\\fLyThuyet.cs",
+              "RelativeDocumentMoniker": "CuoiKy_LTDT\\fLyThuyet.cs",
+              "ToolTip": "C:\\Users\\Tai\\Desktop\\CuoiKy_LTDT\\CuoiKy_LTDT\\CuoiKy_LTDT\\fLyThuyet.cs [Design]",
+              "RelativeToolTip": "CuoiKy_LTDT\\fLyThuyet.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T14:49:40.257Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "fMenu.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Tai\\Desktop\\CuoiKy_LTDT\\CuoiKy_LTDT\\CuoiKy_LTDT\\fMenu.cs",
+              "RelativeDocumentMoniker": "CuoiKy_LTDT\\fMenu.cs",
+              "ToolTip": "C:\\Users\\Tai\\Desktop\\CuoiKy_LTDT\\CuoiKy_LTDT\\CuoiKy_LTDT\\fMenu.cs [Design]",
+              "RelativeToolTip": "CuoiKy_LTDT\\fMenu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T14:30:57.701Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "fGioiThieu.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Tai\\Desktop\\CuoiKy_LTDT\\CuoiKy_LTDT\\CuoiKy_LTDT\\fGioiThieu.cs",
+              "RelativeDocumentMoniker": "CuoiKy_LTDT\\fGioiThieu.cs",
+              "ToolTip": "C:\\Users\\Tai\\Desktop\\CuoiKy_LTDT\\CuoiKy_LTDT\\CuoiKy_LTDT\\fGioiThieu.cs [Design]",
+              "RelativeToolTip": "CuoiKy_LTDT\\fGioiThieu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T14:49:28.278Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "fHuongDan.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Tai\\Desktop\\CuoiKy_LTDT\\CuoiKy_LTDT\\CuoiKy_LTDT\\fHuongDan.cs",
+              "RelativeDocumentMoniker": "CuoiKy_LTDT\\fHuongDan.cs",
+              "ToolTip": "C:\\Users\\Tai\\Desktop\\CuoiKy_LTDT\\CuoiKy_LTDT\\CuoiKy_LTDT\\fHuongDan.cs [Design]",
+              "RelativeToolTip": "CuoiKy_LTDT\\fHuongDan.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T14:49:50.45Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Tai\\Desktop\\CuoiKy_LTDT\\CuoiKy_LTDT\\CuoiKy_LTDT\\Program.cs",
+              "RelativeDocumentMoniker": "CuoiKy_LTDT\\Program.cs",
+              "ToolTip": "C:\\Users\\Tai\\Desktop\\CuoiKy_LTDT\\CuoiKy_LTDT\\CuoiKy_LTDT\\Program.cs",
+              "RelativeToolTip": "CuoiKy_LTDT\\Program.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAMwBIAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T14:44:13.106Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "fUI1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Tai\\Desktop\\CuoiKy_LTDT\\CuoiKy_LTDT\\CuoiKy_LTDT\\fUI1.cs",
+              "RelativeDocumentMoniker": "CuoiKy_LTDT\\fUI1.cs",
+              "ToolTip": "C:\\Users\\Tai\\Desktop\\CuoiKy_LTDT\\CuoiKy_LTDT\\CuoiKy_LTDT\\fUI1.cs [Design]",
+              "RelativeToolTip": "CuoiKy_LTDT\\fUI1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T09:29:49.453Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
